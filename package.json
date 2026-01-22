@@ -1,0 +1,27 @@
+{
+  "name": "nova-api-22-01-2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/dotenv": "^8.2.3",
+    "@types/express": "^5.0.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "sucrase": "^3.35.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "dev": "nodemon src/index.ts",
+    "start:prod": "npm run build && npm run start",
+    "build": "sucrase ./src -d ./dist  --transforms typescript,imports",
+    "start": "node dist/index.js"
+  }
+}
